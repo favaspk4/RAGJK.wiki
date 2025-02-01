@@ -1,4 +1,5 @@
-## ## app/
+## ## 
+app/
     __init__.py          # Initializes the Flask app and configurations.
     models.py            # Defines database models (User, Document, Embedding).
     routes.py            # Defines API routes for authentication and document management.
