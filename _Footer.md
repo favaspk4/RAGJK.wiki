@@ -1,11 +1,11 @@
-app/
+## ## app/
     __init__.py          # Initializes the Flask app and configurations.
     models.py            # Defines database models (User, Document, Embedding).
     routes.py            # Defines API routes for authentication and document management.
     services.py          # Contains business logic for authentication, document handling, and QA.
     utils.py             # Utility functions for initializing the database and authentication.
 ragenv/                  # Virtual environment or environment-specific configurations.
-tests/                   # Unit tests for the application.
+tests/                   # Unit tests for the application.* 
     __init__.py
     test_init.py         # Tests for app initialization.
     test_models.py       # Tests for database models.
