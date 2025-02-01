@@ -1,2 +1,2 @@
-1. `git clone <repository-url>
-1. cd <project-folder>`
+* `git clone <repository-url>`
+* `cd <project-folder>`
