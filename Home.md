@@ -23,3 +23,11 @@ This project is a Flask-based web application that integrates user authenticatio
 
 ### 5.Authentication:
 - JWT (JSON Web Tokens) for secure user authentication.
+
+## Setup Instructions
+### 1. Prerequisites
+- Python 3.8 or higher.
+- PostgreSQL installed and running.
+- Docker (optional, for containerized deployment).
+### 2. Install Dependencies
+1. Clone the repository:
