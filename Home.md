@@ -7,6 +7,6 @@ This project is a Flask-based web application that integrates user authenticatio
 ## Features
 
 ### 1.User Authentication:
-Register new users with roles (admin, staff, user).
-Log in and generate JWT tokens for authenticated access.
-Log out functionality.
+- Register new users with roles (admin, staff, user)
+- Log in and generate JWT tokens for authenticated access.
+- Log out functionality.
