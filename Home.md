@@ -31,5 +31,3 @@ This project is a Flask-based web application that integrates user authenticatio
 - Docker (optional, for containerized deployment).
 ### 2. Install Dependencies
 1. Clone the repository:
-2. Create a virtual environment:
-
